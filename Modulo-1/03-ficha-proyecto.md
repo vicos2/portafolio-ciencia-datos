@@ -33,7 +33,7 @@
 ## 5. Público Objetivo e Impacto en la Toma de Decisiones
 
 ### ¿A quién le sirve la respuesta?
-* **Gerencia Comercial y de Compras (Inventory & Category Managers):** Responsables de planificar el abastecimiento, negociar con proveedores y definir el mix de productos.
+* **Gerencia Comercial y de Compras:** Responsables de planificar el abastecimiento, negociar con proveedores y definir el mix de productos.
 
 ### ¿Qué decisiones concretas apoya?
 * **Planeación de inventario y capital de trabajo:** Anticipar picos estacionales de demanda por categoría para evitar tanto quiebres de stock en temporada alta como sobreinventario en meses de baja rotación.
