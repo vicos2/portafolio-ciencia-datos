@@ -20,14 +20,14 @@
 
 ## 4. Variables Principales del Estudio
 
-| `Order Date` | Fecha (`DD/MM/YYYY`) | Fecha en que se realizó el pedido (2015–2018). 
-| `Ship Mode` | Categórica (4 valores) | Modalidad de envío (*Standard*, *Second*, *First Class*, *Same Day*). 
-| `Segment` | Categórica (3 valores)  | Tipo de cliente (*Consumer*, *Corporate*, *Home Office*). 
-| `Category` | Categórica (3 valores) | Línea principal (*Office Supplies*, *Furniture*, *Technology*). 
-| `Sub-Category` | Categórica (17 valores) | Detalle de producto (*Binders*, *Chairs*, *Phones*, etc.). 
-| `Quantity` | Numérica | Unidades vendidas 
-| `Cost` y `Price` | Numérica | Costo unitario y precio de venta unitario del producto.
-| `Sales` | Numérica | Ingreso total generado por la línea de pedido. |
+| `Order Date` | Fecha (`DD/MM/YYYY`) | Fecha en que se realizó el pedido (2015–2018). \
+| `Ship Mode` | Categórica (4 valores) | Modalidad de envío (*Standard*, *Second*, *First Class*, *Same Day*). \
+| `Segment` | Categórica (3 valores)  | Tipo de cliente (*Consumer*, *Corporate*, *Home Office*). \
+| `Category` | Categórica (3 valores) | Línea principal (*Office Supplies*, *Furniture*, *Technology*). \
+| `Sub-Category` | Categórica (17 valores) | Detalle de producto (*Binders*, *Chairs*, *Phones*, etc.). \
+| `Quantity` | Numérica | Unidades vendidas \
+| `Cost` y `Price` | Numérica | Costo unitario y precio de venta unitario del producto.\
+| `Sales` | Numérica | Ingreso total generado por la línea de pedido. 
 
 
 ## 5. Público Objetivo e Impacto en la Toma de Decisiones
