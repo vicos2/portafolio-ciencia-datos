@@ -15,13 +15,13 @@ Archivo `sales data.csv` recién descargado, sin estructura de tabla oficial y c
 
 ### Evidencia visual de los hallazgos y correcciones
 
-* **Hallazgo 1 — Valores nulos en códigos postales (`Valores Nulos.jpg`)**:
+* **Hallazgo 1 — Valores nulos en códigos postales **:
   ![Valores nulos en Postal Code](imgs/Valores%20Nulos.jpg)
 
-* **Hallazgo 2 — Formato de texto para conservar ceros iniciales (`Error Postales.png`)**:
+* **Hallazgo 2 — Formato de texto para conservar ceros iniciales **:
   ![Corrección de ceros iniciales en Postal Code](imgs/Error%20Postales.png)
 
-* **Hallazgo 3 — Valores negativos en `Profit` original vs. `Profit` recalculado (`Error Profit.png` y `Profit formulado.png`)**:
+* **Hallazgo 3 — Valores negativos en `Profit` original vs. `Profit` recalculado **:
   ![Profit original con valores negativos](imgs/Error%20Profit.png)
   ![Profit recalculado con fórmula](imgs/Profit%20formulado.png)
 
@@ -36,6 +36,6 @@ Dataset estructurado como tabla oficial de Excel con filtros activos, formato es
 
 ## 4. Pregunta sencilla respondida ordenando y filtrando
 
-* **Pregunta:** ¿Cuál fue la línea de pedido con el mayor monto individual de venta (`Sales`) dentro de la categoría `Office Supplies` y en qué estado se registró?
-* **Procedimiento en la tabla de Excel:** Se filtró la columna `Category` dejando únicamente **`Office Supplies`** y posteriormente se ordenó la columna `Sales` **de mayor a menor**.
-* **Respuesta:** El pedido **`CA-2016-102260`** realizado en **Franklin, Tennessee** (cliente *Sanjit Jacobs*), correspondiente a **25 unidades** de *Pressboard Data Binder, Crimson, 12" X 8 1/2"* (subcategoría `Binders`), con un monto de venta de **$24,973.49 USD**.
+* **Pregunta:** ¿Cuál fue la línea de pedido con el mayor monto individual de venta (`Sales`)?
+* **Procedimiento en la tabla de Excel: se ordenó la columna `Sales` **de mayor a menor**.
+* **Respuesta:** El pedido **`CA-2016-102260`** realizado por **Sanjit Jacobs** correspondiente a **25 unidades** de *Pressboard Data Binder, Crimson, 12" X 8 1/2"* con un monto de venta de **$24,973.49 USD**.
