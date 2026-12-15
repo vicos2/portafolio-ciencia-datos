@@ -28,7 +28,7 @@ Muestra los botones de filtro, título descriptivo sin conclusión (`Meses de ma
 ![Gráfico mensual antes de limpiar](imgs/meses_mayo_venta.png)
 
 ### Después (Versión limpia)
-Se quitaron los botones de tabla dinámica, se reescribió el encabezado con el hallazgo principal y se utilizó color preatentivo naranja únicamente en el mes líder (noviembre):
+Se quitaron los botones de tabla dinámica, se reescribió el encabezado con el hallazgo principal, se acomodaron las barras de mayor a menor venta y se utilizó color preatentivo naranja únicamente en el mes líder (noviembre):
 
 ![Noviembre lidera las ventas anuales y cuadruplica los ingresos de febrero](imgs/meses_mayor_venta_formato_mejorado.png)
 
