@@ -3,7 +3,7 @@
 ## 1. Dataset cargado (Vista de Tabla)
 Se importó la base limpia `sales data` a Power BI Desktop verificando los tipos de datos, donde las columnas de sales, profit y cost se habian formateado como enteros ya que PowerBi contaba el "." como una "," por lo que se hizo el cambio de formato y se verifica la integridad de los 9,800 filas disponibles en la vista de tabla:
 
-![Vista de tabla con los 9,800 registros cargados](imgs/Vista_De_Tabla.jpg)
+![Vista de tabla con los 9,800 registros cargados](imgs/Vista_De_Tabla.png)
 
 ---
 
