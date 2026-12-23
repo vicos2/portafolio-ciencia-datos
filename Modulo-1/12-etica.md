@@ -9,7 +9,7 @@
 | 5 | **¿Quién podría salir perjudicado por una decisión tomada con mi dashboard?** | Sí, Regiones, sucursales o encargados de departamentos con menor volumen (`Furniture` o `Technology`) podrían sufrir recortes de presupuesto o inventario si son evaluadas solo por ventas brutas sin considerar su contexto local. |\
 | 6 | **¿Podría explicarle el resultado a esa persona?** | Sí, todas las métricas del tablero (`SUM`, `AVERAGE`, `DIVIDE`) son transparentes y trazables hasta cada registro individual de venta. |\
 | 7 | **Si se automatizara, ¿a cuántas personas afectaría?** | Afectaría directamente a los 793 clientes únicos registrados en las 9,800 transacciones y a los equipos operativos de las 4 regiones comerciales. |\
-| 8 | **¿Habría forma de corregir un error o apelar?** | Sí, al ser un tablero descriptivo de apoyo y no un sistema de decisión automatizada, cualquier error en los datos puede corregirse en el origen y revisarse. |\
+| 8 | **¿Habría forma de corregir un error o apelar?** | Sí, al ser un tablero descriptivo de apoyo y no un sistema de decisión automatizada, cualquier error en los datos puede corregirse en el origen y revisarse. |
 
 ---
 
