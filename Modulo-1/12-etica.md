@@ -4,7 +4,7 @@
 
 | 1 | **¿Contiene datos personales y/o sensibles?** | Contiene datos personales identificables (`Customer ID`, `Customer Name`, `City`, `Postal Code`), pero no incluye datos sensibles. | \
 | 2 | **¿Se podría reidentificar a alguien cruzando columnas?** | Sí, al cruzar **`City` + `Postal Code` + `Order Date`** junto con el producto comprado permitiría identificar al comprador. | \
-| 3 | **¿Qué grupos están sub o sobrerrepresentados?** | `Office Supplies` concentra cerca del **60 %** de las ventas y el segmento `Consumer` junto con las principales ciudades contienen la mayor parte de los registros. | \ 
+| 3 | **¿Qué grupos están sub o sobrerrepresentados?** | `Office Supplies` concentra cerca del **60 %** de las ventas y el segmento `Consumer` junto con las principales ciudades contienen la mayor parte de los registros. |\
 | 4 | **¿Alguna variable es proxy de un atributo sensible?** | Sí, `Postal Code` y `City` pueden actuar indirectamente como proxies del nivel socioeconómico de los clientes según la zona geográfica. | \
 | 5 | **¿Quién podría salir perjudicado por una decisión tomada con mi dashboard?** | Sí, Regiones, sucursales o encargados de departamentos con menor volumen (`Furniture` o `Technology`) podrían sufrir recortes de presupuesto o inventario si son evaluadas solo por ventas brutas sin considerar su contexto local. |\
 | 6 | **¿Podría explicarle el resultado a esa persona?** | Sí, todas las métricas del tablero (`SUM`, `AVERAGE`, `DIVIDE`) son transparentes y trazables hasta cada registro individual de venta. |\
